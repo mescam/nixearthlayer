@@ -18,7 +18,7 @@
           inherit system overlays;
         };
 
-        version = "0.4.6";
+        version = "0.5.1";
         rev = "v${version}";
 
         rustPlatform = pkgs.makeRustPlatform {
@@ -34,7 +34,7 @@
             owner = "samsoir";
             repo = "xearthlayer";
             rev = rev;
-            hash = "sha256-Ur5SEigBqglx+jE4OwtWENWmb1hwdvr7RPrQ530hdKo=";
+            hash = "sha256-6s0O5h4y38NL20sdbG7B6BQATkiNZJw5TI+o5haWMi0=";
           };
 
           cargoLock = {
